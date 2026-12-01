@@ -60,7 +60,7 @@
     "esbuild": "0.28.2",
     "eslint": "^10.10.0",
     "rimraf": "^6.1.3",
-    "serve": "14.2.6"
+    "serve": "14.2.8"
   },
   "keywords": [
     "datetime",
